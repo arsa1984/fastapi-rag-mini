@@ -27,6 +27,7 @@ G --> H[Generate Answer with OpenAI Chat]
 
 
 
+
 fastapi-rag-mini/
 │
 ├── app/
@@ -41,12 +42,38 @@ fastapi-rag-mini/
 └── .env
 
 
+📂 Project Structure
+
+fastapi-rag-mini/
+│
+├── app/
+│   ├── main.py          # FastAPI entrypoint (/ and /ask)
+│   ├── embeddings.py    # Builds FAISS index from data/
+│   └── retriever.py     # Retrieves context & generates answer
+│
+├── data/                # Sample .txt files + FAISS index
+├── requirements.txt
+├── Dockerfile
+├── README.md
+└── .env
+
+
+🐳 Run with Docker
+
+Build image
 docker build -t rag-mini .
 
+
+Generate embeddings
 
 docker run --rm --env-file .env -v $(pwd):/app rag-mini python app/embeddings.py
 
 
+Start API
+
 docker run -p 8060:8060 --env-file .env rag-mini
+
+
 Then visit:
+
 👉 http://localhost:8060/docs

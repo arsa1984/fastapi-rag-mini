@@ -16,7 +16,6 @@ A lightweight **Retrieval-Augmented Generation (RAG)** demo using **FastAPI**, *
 
 ## 🧩 Architecture
 
-```mermaid
 graph TD
 A[Text files in data/] --> B[OpenAI Embedding]
 B --> C[FAISS Index]
@@ -24,6 +23,7 @@ D[User Query] --> E[OpenAI Embedding]
 E --> F[Search FAISS for nearest vector]
 F --> G[Retrieve Context]
 G --> H[Generate Answer with OpenAI Chat]
+
 
 
 

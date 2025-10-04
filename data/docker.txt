@@ -1,0 +1,1 @@
+Docker allows packaging applications into containers that can run anywhere.

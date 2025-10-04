@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+
+# FAISS index and local data
+*.faiss
+*.npy
+data/*.faiss
+data/*.npy
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VSCode settings
+.vscode/
+
+# Docker
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
